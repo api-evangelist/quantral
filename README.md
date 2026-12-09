@@ -72,9 +72,10 @@ Quantral is an investment‑ideas platform that aggregates alternative data from
 
 Everything profiled for Quantral is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/quantral/](https://apis.io/providers/quantral/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- [Quantral Agent API](https://apis.io/apis/quantral/quantral-agent-api/) — The Agent API from Quantral — 3 operation(s) for agent.
+- [Quantral API](https://apis.io/apis/quantral/quantral-api/) — Public API providing access to Quantral's investment signals and alternative data.
+- [Quantral Agent API](https://apis.io/apis/quantral/quantral-agent-api/) — The Agent API from Quantral, for agent.
 
 ### Published properties
 
