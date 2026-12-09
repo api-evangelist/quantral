@@ -66,7 +66,7 @@
 
 Quantral is an investment‑ideas platform that aggregates alternative data from finance X, Reddit, Substack, YouTube finance shows, Korean Naver blogs, Telegram broker research, U.S. Congress stock disclosures, and insider trades. It scores each company from 0‑100 and grades each voice on historical accuracy, surfacing the strongest signals for investors. The service offers a web portal, iOS and Android apps, and a public API if available.
 
-**Areas:** Company · Finance · Data · Analytics · AI
+**Areas:** Company · Finance · Data · Analytics · Artificial Intelligence
 
 ## Quantral on APIs.io
 
@@ -74,11 +74,23 @@ Everything profiled for Quantral is published on APIs.io rather than in this rep
 
 ### APIs (1)
 
-- [Quantral API](https://apis.io/apis/quantral/quantral-api/) — Public API providing access to Quantral's investment signals and alternative data.
+- [Quantral Agent API](https://apis.io/apis/quantral/quantral-agent-api/) — The Agent API from Quantral — 3 operation(s) for agent.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Quantral Agentic Access](https://apis.io/agentic-access/quantral/quantral-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Quantral API Rules](https://apis.io/rules/quantral/quantral-rules/)
 
 #### Security (2)
 
@@ -112,6 +124,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://quantral.com)
 - [Documentation](https://quantral.com/learn)
 - [Getting started](https://quantral.com/features)
+- [API reference](https://app.quantral.com/llms.txt)
 - [Pricing](https://quantral.com/pricing)
 - [Support](https://quantral.com/support)
 - [Blog](https://quantral.com/blog)
@@ -120,25 +133,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.3** — thin · rubric 0.25.0 · scored 2026-10-30
+**Kin Score 28.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.9 |
+| Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 60.0 |
+| Access clarity | 66.0 |
 
-**Agent readiness 24.3** — agent-aware
+**Agent readiness 20.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -156,8 +169,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 21.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/quantral/](https://apis.io/providers/quantral/).
 
